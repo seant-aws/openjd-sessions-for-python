@@ -1,3 +1,15 @@
+## 0.17.0 (2026-12-02)
+
+
+### Features
+* Require openjd-model 0.19 (#34) ([`01ac80f`](https://github.com/seant-aws/openjd-sessions-for-python/commit/01ac80f073aa4c2b8af6c29878b6c9048d4a0714))
+* Require openjd-model 0.19 ([`01ac80f`](https://github.com/seant-aws/openjd-sessions-for-python/commit/01ac80f073aa4c2b8af6c29878b6c9048d4a0714))
+* Require openjd-model 0.18 (#32) ([`b4d1478`](https://github.com/seant-aws/openjd-sessions-for-python/commit/b4d14780512d6e859fb6d8f77d5cd69c27a71d1b))
+
+### Bug Fixes
+* Use openjd.model.resolve_let_bindings after upstream rename ([`01ac80f`](https://github.com/seant-aws/openjd-sessions-for-python/commit/01ac80f073aa4c2b8af6c29878b6c9048d4a0714))
+
+
 ## 0.16.0 (2026-11-20)
 
 
