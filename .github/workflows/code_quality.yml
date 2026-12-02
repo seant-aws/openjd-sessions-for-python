@@ -2,7 +2,7 @@ name: Code Quality
 
 on:
   pull_request:
-    branches: [ mainline, release, 'patch_*' ]
+    branches: [ rt-ci, mainline, release, 'patch_*' ]
   workflow_call:
     inputs:
       branch:
@@ -19,8 +19,10 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
         python-version: ['3.10', '3.11', '3.12', '3.13', '3.14']
-    uses: OpenJobDescription/.github/.github/workflows/reusable_python_build.yml@mainline
+    # Fork testing: the fork's Python build, which installs the rehearsal parents from their prerelease assets.
+    uses: seant-aws/openjd-dot-github/.github/workflows/reusable_python_build.yml@release-train-gh-first # zizmor: ignore[unpinned-uses]
     with:
       os: ${{ matrix.os }}
       python-version: ${{ matrix.python-version }}
       ref: ${{inputs.tag}}
+      rehearsal_parents: "seant-aws/openjd-model-for-python"
