@@ -33,7 +33,7 @@ classifiers = [
 dependencies = [
   # 0.14 is the floor so that this package and the packages that depend on it,
   # such as openjd-cli, use the latest openjd-model release.
-  "openjd-model >= 0.19,< 0.20",
+  "openjd-model >= 0.20,< 0.21",
   "pywin32 >= 307; platform_system == 'Windows'",
   "psutil >= 5.9,< 7.3; platform_system == 'Windows'",
 ]
