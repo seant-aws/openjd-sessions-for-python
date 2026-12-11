@@ -528,7 +528,7 @@ def apply_let_bindings(*, symtab: SymbolTable, let_bindings: list[str]) -> None:
             )
     # Single-sourced in openjd.model (parse-memoized; skips malformed
     # bindings; raises ValueError naming the failing binding).
-    _model_resolve_let_expressions(symtab=symtab, let_bindings=let_bindings)
+    _model_resolve_let_expressions(symtab=symtab, bindings=let_bindings)
 
 
 class ScriptRunnerBase(ABC):
