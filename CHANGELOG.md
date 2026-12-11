@@ -1,3 +1,10 @@
+## 0.21.0 (2026-12-11)
+
+
+### Features
+* Require openjd-model 0.23 (#42) ([`240dab0`](https://github.com/seant-aws/openjd-sessions-for-python/commit/240dab06519a4e2590894a530f5cb583a236abe3))
+
+
 ## 0.20.0 (2026-12-11)
 
 
