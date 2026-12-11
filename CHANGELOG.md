@@ -1,3 +1,14 @@
+## 0.20.0 (2026-12-11)
+
+
+### Features
+* Require openjd-model 0.22 (#40) ([`0687390`](https://github.com/seant-aws/openjd-sessions-for-python/commit/0687390a12a4f2dc346529bd9508d73866603f2b))
+* Require openjd-model 0.22 ([`0687390`](https://github.com/seant-aws/openjd-sessions-for-python/commit/0687390a12a4f2dc346529bd9508d73866603f2b))
+
+### Bug Fixes
+* pass bindings to resolve_let_expressions after openjd-model 0.22.0 ([`0687390`](https://github.com/seant-aws/openjd-sessions-for-python/commit/0687390a12a4f2dc346529bd9508d73866603f2b))
+
+
 ## 0.19.0 (2026-12-11)
 
 
