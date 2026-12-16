@@ -76,7 +76,7 @@ __all__ = ("SessionState", "Session", "EnvironmentIdentifier")
 
 
 SESSION_DIR_NAME_LENGTH = 8
-"""Length of a session working directory's name.
+"""The length of a session working directory's name.
 
 - Every character is charged against MAX_PATH (260) for the applications a job
   runs, which are not long-path aware, so `LongPathsEnabled` and `\\\\?\\` do not
