@@ -1,3 +1,11 @@
+## 0.22.1 (2026-12-16)
+
+
+
+### Bug Fixes
+* say what the session directory name length docstring describes ([`7bd9952`](https://github.com/seant-aws/openjd-sessions-for-python/commit/7bd99523b49891f7639e581f3ca29703e85f9984))
+
+
 ## 0.22.0 (2026-12-16)
 
 
