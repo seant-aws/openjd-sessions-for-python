@@ -245,7 +245,7 @@ def setup_action_filter_test(
 
     # Create a RevisionExtensions with the provided extensions or an empty set
     revision_extensions = RevisionExtensions(
-        spec_rev=SpecificationRevision.v2023_09, supported_extensions=enabled_extensions or []
+        spec_rev=SpecificationRevision.v2023_09, extensions=enabled_extensions or []
     )
 
     # Create the filter directly with the provided parameters

@@ -46,7 +46,7 @@ def test_redaction_with_string_formatting():
 
     # Create a RevisionExtensions with REDACTED_ENV_VARS enabled
     revision_extensions = RevisionExtensions(
-        spec_rev=SpecificationRevision.v2023_09, supported_extensions=["REDACTED_ENV_VARS"]
+        spec_rev=SpecificationRevision.v2023_09, extensions=["REDACTED_ENV_VARS"]
     )
 
     # Create the filter

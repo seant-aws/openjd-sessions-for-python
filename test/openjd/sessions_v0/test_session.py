@@ -3449,7 +3449,7 @@ class TestEnvironmentVariablesInTasks_2023_09:
         job_parameter_values = {"Foo": ParameterValue(type=ParameterValueType.STRING, value="Bar")}
         enabled_extensions = ["REDACTED_ENV_VARS"]
         revision_extensions = RevisionExtensions(
-            spec_rev=SpecificationRevision.v2023_09, supported_extensions=enabled_extensions
+            spec_rev=SpecificationRevision.v2023_09, extensions=enabled_extensions
         )
 
         # WHEN
@@ -3580,7 +3580,7 @@ class TestEnvironmentVariablesInTasks_2023_09:
         session_id = uuid.uuid4().hex
         job_params = dict[str, ParameterValue]()
         revision_extensions = RevisionExtensions(
-            spec_rev=SpecificationRevision.v2023_09, supported_extensions=["REDACTED_ENV_VARS"]
+            spec_rev=SpecificationRevision.v2023_09, extensions=["REDACTED_ENV_VARS"]
         )
         with Session(
             session_id=session_id,
@@ -3655,7 +3655,7 @@ class TestEnvironmentVariablesInTasks_2023_09:
 
         # WHEN
         revision_extensions = RevisionExtensions(
-            spec_rev=SpecificationRevision.v2023_09, supported_extensions=["REDACTED_ENV_VARS"]
+            spec_rev=SpecificationRevision.v2023_09, extensions=["REDACTED_ENV_VARS"]
         )
         with Session(
             session_id=session_id,
