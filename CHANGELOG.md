@@ -1,3 +1,14 @@
+## 0.22.0 (2026-12-16)
+
+
+### Features
+* Require openjd-model 0.24 (#45) ([`b57aca1`](https://github.com/seant-aws/openjd-sessions-for-python/commit/b57aca1e578edb4069e4ad0959a9481eabbbadfa))
+* Require openjd-model 0.24 ([`b57aca1`](https://github.com/seant-aws/openjd-sessions-for-python/commit/b57aca1e578edb4069e4ad0959a9481eabbbadfa))
+
+### Bug Fixes
+* pass extensions to RevisionExtensions after openjd-model 0.24.0 ([`b57aca1`](https://github.com/seant-aws/openjd-sessions-for-python/commit/b57aca1e578edb4069e4ad0959a9481eabbbadfa))
+
+
 ## 0.21.0 (2026-12-11)
 
 
