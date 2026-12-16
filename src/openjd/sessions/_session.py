@@ -400,7 +400,7 @@ class Session(object):
         os_env_vars: Optional[dict[str, str]] = None,
         session_root_directory: Optional[Path] = None,
         revision_extensions: RevisionExtensions = RevisionExtensions(
-            spec_rev=SpecificationRevision.v2023_09, supported_extensions=[]
+            spec_rev=SpecificationRevision.v2023_09, extensions=[]
         ),
     ):
         """
