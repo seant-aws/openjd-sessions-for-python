@@ -352,7 +352,7 @@ class TestEmbeddedFiles:
             )
             filename = tmp_path / uuid.uuid4().hex
             testdataresult = "some data"
-            symtab = SymbolTable(source={"Var.Value": testdataresult})
+            symtab = SymbolTable(base={"Var.Value": testdataresult})
 
             # WHEN
             test_obj._materialize_file(filename, test_file, symtab)
@@ -837,7 +837,7 @@ class TestEmbeddedFiles:
                 symbol: str
                 filename: str
 
-            symtab = SymbolTable(source={"Given.Symbol": "Symbol"})  # empty
+            symtab = SymbolTable(base={"Given.Symbol": "Symbol"})  # empty
             test_data: list[Datum] = [
                 Datum(
                     symbol="Env.File.Foo",

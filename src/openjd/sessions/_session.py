@@ -2036,7 +2036,7 @@ class Session(object):
                 reference did not resolve.
             RuntimeError: an embedded file could not be written to disk.
         """
-        symtab = SymbolTable(source=base)
+        symtab = SymbolTable(base=base)
         if embedded_files:
             file_writer = EmbeddedFiles(
                 logger=self._logger,
