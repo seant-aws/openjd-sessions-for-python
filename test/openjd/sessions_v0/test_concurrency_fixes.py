@@ -56,7 +56,7 @@ class TestF1EnvScriptCancelDuringSetup:
                 )
             )
         )
-        symtab = SymbolTable(source={})
+        symtab = SymbolTable(base={})
 
         runner = EnvironmentScriptRunner(
             logger=logger,
@@ -99,7 +99,7 @@ class TestF3MonotonicMergePendingCancels:
                 )
             )
         )
-        symtab = SymbolTable(source={})
+        symtab = SymbolTable(base={})
 
         runner = EnvironmentScriptRunner(
             logger=logger,
@@ -138,7 +138,7 @@ class TestF3MonotonicMergePendingCancels:
                 )
             )
         )
-        symtab = SymbolTable(source={})
+        symtab = SymbolTable(base={})
 
         runner = EnvironmentScriptRunner(
             logger=logger,
@@ -178,7 +178,7 @@ class TestF3MonotonicMergePendingCancels:
                 )
             )
         )
-        symtab = SymbolTable(source={})
+        symtab = SymbolTable(base={})
 
         runner = EnvironmentScriptRunner(
             logger=logger,
@@ -222,7 +222,7 @@ class TestF7SelfJoinDetection:
                 )
             )
         )
-        symtab = SymbolTable(source={})
+        symtab = SymbolTable(base={})
 
         runner = EnvironmentScriptRunner(
             logger=logger,
@@ -272,7 +272,7 @@ class TestF8ObserverExceptionHandling:
                 )
             )
         )
-        symtab = SymbolTable(source={})
+        symtab = SymbolTable(base={})
 
         runner = EnvironmentScriptRunner(
             logger=logger,

@@ -103,7 +103,7 @@ class StepScriptRunner(ScriptRunnerBase):
         # Task.File.*), and contents are written after (so `data` can
         # reference let-bound values) — mirroring the openjd-rs runner.
         if self._script.embeddedFiles is not None:
-            symtab = SymbolTable(source=self._symtab)
+            symtab = SymbolTable(base=self._symtab)
             self._materialize_files(
                 EmbeddedFilesScope.STEP,
                 self._script.embeddedFiles,
@@ -114,7 +114,7 @@ class StepScriptRunner(ScriptRunnerBase):
             if self.state == ScriptRunnerState.FAILED:
                 return
         elif let_bindings:
-            symtab = SymbolTable(source=self._symtab)
+            symtab = SymbolTable(base=self._symtab)
             if not self._apply_let_bindings_or_fail(symtab, let_bindings):
                 return
         else:

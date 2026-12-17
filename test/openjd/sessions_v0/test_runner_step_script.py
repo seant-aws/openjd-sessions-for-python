@@ -76,7 +76,7 @@ class TestStepScriptRunner:
                 )
             )
         )
-        symtab = SymbolTable(source={"Task.Command": python_exe})
+        symtab = SymbolTable(base={"Task.Command": python_exe})
         logger = build_logger(queue_handler)
         runner = StepScriptRunner(
             logger=logger,
@@ -121,7 +121,7 @@ class TestStepScriptRunner:
                 )
             ],
         )
-        symtab = SymbolTable(source={"Task.Command": python_exe})
+        symtab = SymbolTable(base={"Task.Command": python_exe})
         logger = build_logger(queue_handler)
         runner = StepScriptRunner(
             logger=logger,
@@ -268,7 +268,7 @@ class TestStepScriptRunner:
                         )
                     )
                 )
-                symtab = SymbolTable(source={"Task.Command": python_exe})
+                symtab = SymbolTable(base={"Task.Command": python_exe})
                 runner = StepScriptRunner(
                     logger=MagicMock(),
                     session_working_directory=tmp_path,

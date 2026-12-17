@@ -150,7 +150,7 @@ class EnvironmentScriptRunner(ScriptRunnerBase):
             self._environment_script is not None
             and self._environment_script.embeddedFiles is not None
         ):
-            symtab = SymbolTable(source=self._symtab)
+            symtab = SymbolTable(base=self._symtab)
             # Note: _materialize_files calls the callback if it fails.
             self._materialize_files(
                 EmbeddedFilesScope.ENV,
@@ -163,7 +163,7 @@ class EnvironmentScriptRunner(ScriptRunnerBase):
             if self.state == ScriptRunnerState.FAILED:
                 return
         elif let_bindings:
-            symtab = SymbolTable(source=self._symtab)
+            symtab = SymbolTable(base=self._symtab)
             if not self._apply_let_bindings_or_fail(symtab, let_bindings):
                 return
         else:

@@ -630,7 +630,7 @@ class TestScriptRunnerBase:
         )
         python_app_loc = (Path(__file__).parent / "support_files" / "app_20s_run.py").resolve()
         symtab = SymbolTable(
-            source={
+            base={
                 "Task.PythonInterpreter": python_exe,
                 "Task.ScriptFile": str(python_app_loc),
             }
@@ -699,7 +699,7 @@ class TestScriptRunnerBase:
             args=[ArgString_2023_09("-c"), ArgString_2023_09("pass")],
             timeout=action_timeout_seconds,
         )
-        symtab = SymbolTable(source={"Task.PythonInterpreter": python_exe})
+        symtab = SymbolTable(base={"Task.PythonInterpreter": python_exe})
         captured: list[Optional[timedelta]] = []
 
         with TerminatingRunner(logger=MagicMock(), session_working_directory=tmp_path) as runner:
@@ -742,7 +742,7 @@ class TestScriptRunnerBase:
         )
         python_app_loc = (Path(__file__).parent / "support_files" / "app_20s_run.py").resolve()
         symtab = SymbolTable(
-            source={
+            base={
                 "Task.PythonInterpreter": python_exe,
                 "Task.ScriptFile": str(python_app_loc),
             }
@@ -785,7 +785,7 @@ class TestScriptRunnerBase:
             ],
             timeout=None,
         )
-        symtab = SymbolTable(source={"Task.PythonInterpreter": python_exe})
+        symtab = SymbolTable(base={"Task.PythonInterpreter": python_exe})
         logger = build_logger(queue_handler)
         with TerminatingRunner(logger=logger, session_working_directory=tmp_path) as runner:
             # WHEN
@@ -832,7 +832,7 @@ class TestScriptRunnerBase:
             args=[ArgString_2023_09("ok")],
             timeout=timeout_seconds,
         )
-        symtab = SymbolTable(source={"Task.Command": "echo" if is_posix() else "cmd.exe"})
+        symtab = SymbolTable(base={"Task.Command": "echo" if is_posix() else "cmd.exe"})
         logger = build_logger(queue_handler)
 
         # WHEN
