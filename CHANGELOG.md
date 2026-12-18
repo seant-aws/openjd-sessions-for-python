@@ -1,3 +1,14 @@
+## 0.23.0 (2026-12-17)
+
+
+### Features
+* Require openjd-model 0.25 (#48) ([`4bed48d`](https://github.com/seant-aws/openjd-sessions-for-python/commit/4bed48d39f67dee57529fa3e23a971ed03d7107e))
+* Require openjd-model 0.25 ([`4bed48d`](https://github.com/seant-aws/openjd-sessions-for-python/commit/4bed48d39f67dee57529fa3e23a971ed03d7107e))
+
+### Bug Fixes
+* pass base= to SymbolTable for openjd-model 0.25 ([`4bed48d`](https://github.com/seant-aws/openjd-sessions-for-python/commit/4bed48d39f67dee57529fa3e23a971ed03d7107e))
+
+
 ## 0.22.1 (2026-12-16)
 
 
