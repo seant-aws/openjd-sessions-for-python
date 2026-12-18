@@ -1,3 +1,11 @@
+## 0.23.1 (2026-12-18)
+
+
+
+### Bug Fixes
+* say what check_os raises in its docstring ([`2c63f3f`](https://github.com/seant-aws/openjd-sessions-for-python/commit/2c63f3fe12296de122f63d6266202661ae0ed1a3))
+
+
 ## 0.23.0 (2026-12-17)
 
 
