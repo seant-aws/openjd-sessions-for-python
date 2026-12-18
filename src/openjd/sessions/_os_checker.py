@@ -26,6 +26,7 @@ def is_macos() -> bool:
 
 
 def check_os() -> None:
+    """Raise NotImplementedError when this operating system is neither POSIX nor Windows."""
     if not (is_posix() or is_windows()):
         raise NotImplementedError(
             "Open Job Description can be only run in Posix or Windows system."
